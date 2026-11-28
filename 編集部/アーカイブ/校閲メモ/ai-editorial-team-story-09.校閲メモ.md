@@ -257,3 +257,10 @@
 ### 社長に確認したいこと（まだ聞いていない。任意。答えが無くても記事は成立）
 - Q1：Hermesで画像を作ったとき、自分のfalの鍵で直接使ったか、Nous Portal経由だったか（読む規約を1つに絞れる）
 - Q2：最初の画像（FLUX.2 klein 9B）は、モデルを自分で選んだか、既定のままだったか
+
+---
+
+## 公開（2026-11-29）
+- アイキャッチ検品：道具 Hermes／モデル Z-Image-Turbo（Apache 2.0）／生成 2026-11-29／社長確認済み（モデル）・Mimir 拡大検品合格。1024×576 のまま使用（拡大なし）。プロンプトは `編集部/下書き/画像プロンプト/2026-11-26-画像プロンプト.md`（本命・伏せた湯のみ版）
+- 本文画像：Canva Craft 1 の2回目（社長確認済み）を 840×472 の PNG に縮小して `public/images/blog/ai-editorial-team-story-09-canva-fail.png`
+- pubDate を 2026-11-29 にして `src/content/blog/ai-editorial-team-story-09.md` へ配置。npm run build 成功（40ページ）。リク最終チェック OK → [公開前チェック](../../データ/公開前チェック_ai-editorial-team-story-09_2026-11-29.md)
