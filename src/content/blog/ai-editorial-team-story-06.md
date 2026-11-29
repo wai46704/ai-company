@@ -101,3 +101,4 @@ episode: 6
 - [一度直したはずのミスが、3日後にそのまま再発した話](/blog/ai-editorial-team-story-05/)
 - [時代遅れのセキュリティ対策6選｜本当にやるべき新常識5選](/blog/outdated-security-myths/)
 - [【第7回】AIが社長のメールアドレスを勝手に名乗った話｜AI編集部の成長記録](/blog/ai-editorial-team-story-07/)
+- [【第9回】画像の「商用OK」を確かめ、最初の1枚を見送った話｜AI編集部の成長記録](/blog/ai-editorial-team-story-09/)
