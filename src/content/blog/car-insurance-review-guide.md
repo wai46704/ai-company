@@ -165,11 +165,9 @@ heroImage: "/images/hero/car-insurance-review-guide.jpg"
 
 #### おすすめ一括見積もりサービス3選
 
-<p style="font-size: 0.75rem; color: #888; margin-bottom: 4px;">PR（広告）／以下は広告リンクを含みます</p>
-
 | サービス名 | 特徴 |
 |---|---|
-| [保険スクエアbang！](https://www.bang.co.jp/promo/landing05/?ID=abcaw00069&soid=34286.304716&_rt_ck=263.260610474205) | 最大20社を一括比較。利用者数No.1クラスの老舗サービス |
+| [保険スクエアbang！](https://www.bang.co.jp/car/) | 最大20社を一括比較できる老舗の一括見積もりサービス |
 | [保険の窓口インズウェブ](https://www.insweb.co.jp/car/) | ソニーグループ運営。最大20社から一括見積もりが可能 |
 | [カカクコム自動車保険比較](https://hoken.kakaku.com/kuruma_hoken/) | 価格.com運営。条件別ランキングで最安値を探しやすい |
 

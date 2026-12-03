@@ -173,5 +173,5 @@ iDeCoを満額拠出していると、所得税・住民税がすでに安くな
 
 ## あわせて読みたい
 
-- [お盆の帰省で親とお金の話｜最低限確認したい5つのこと](/blog/obon-parents-money-talk/)
+- [帰省のときに親とお金の話｜最低限確認したい5つのこと](/blog/obon-parents-money-talk/)
 - [「最強の盾」生活防衛資金の作り方](/blog/seikatsu-bouei-shikin-guide/)
