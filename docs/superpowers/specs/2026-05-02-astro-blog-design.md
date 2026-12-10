@@ -99,7 +99,7 @@ package.json
 - メタ行にカテゴリ・公開日を表示。`updatedDate` がある記事だけ「更新日 YYYY年M月D日」も表示（2026-10追加）
 - 本文（連載記事は全話リスト）の下に**筆者情報ボックス**（アバター画像・名前・簡単な紹介・記事の作り方の一文・「プロフィールを見る」「編集方針を見る（`/editorial-policy/`）」リンク）を全記事に自動表示（E-E-A-T対策）
 - `<head>` に `article:published_time`（＋`updatedDate` があれば `article:modified_time`）と、JSON-LD（schema.org `BlogPosting`。author/publisher は Person「Naoki」）を出力（`BaseLayout` の `type="article"` のときだけ。JSON-LD と `article:modified_time` は2026-10追加）
-- Markdownを本文としてレンダリング
+- Markdownを本文としてレンダリング。Markdownから作られた要素にはAstroの範囲限定スタイルの目印が付かないため、本文用のスタイルは `BlogLayout.astro` の `.post-content :global(要素名)` で当てる（2026-12-11修正）。本文中のリンクだけ基調色（`--color-dev`）に黒を2割混ぜた色＋下線
 - 筆者情報ボックスの下に `NewsletterCTA`（Substackの購読ページへ誘導。埋め込みフォームは使わない）
 - `series` があればタイトルの上に「📖 連載〈連載名〉第N回」ラベル、本文の下に同じ連載の**全話リストを自動生成**（`episode` 昇順・現在の記事に「▶ この記事」表示。話が増えても手作業不要）
 - ページ下部に前後記事へのナビゲーション（全記事を公開日順に並べた前＝古い記事／次＝新しい記事）
