@@ -297,6 +297,11 @@ if (series) {
     margin: 28px 0 12px;
   }
 
+  /* h4：見出しの段階（h2=上40・下16、h3=上28・下12）に合わせて、もう一段小さい余白にする */
+  .post-content :global(h4) {
+    margin: 24px 0 8px;
+  }
+
   .post-content :global(p) {
     margin-bottom: 20px;
   }
@@ -308,6 +313,21 @@ if (series) {
 
   .post-content :global(li) {
     margin-bottom: 8px;
+  }
+
+  /* 引用：前後を段落どうし（20px）より広く空け、箇条書きと同じ24pxだけ右へ寄せて本文と見分ける */
+  .post-content :global(blockquote) {
+    margin: 28px 0 28px 24px;
+  }
+
+  /* 見出しのすぐ下に引用が来たときは、見出し側の余白だけを使い、見出しと離れすぎないようにする */
+  .post-content :global(:is(h2, h3, h4) + blockquote) {
+    margin-top: 0;
+  }
+
+  /* 区切り線：上下を同じ40pxにする（すぐ下に来ることが多いh2の上の余白40pxと揃える） */
+  .post-content :global(hr) {
+    margin: 40px 0;
   }
 
   .post-content :global(code) {
